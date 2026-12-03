@@ -32,6 +32,7 @@ export function ConnectForm() {
                 error: methods.formState.errors.name?.message,
                 required: true,
               }}
+              styling={{ container: "sm:col-span-1 col-span-2" }}
             />
             <InputGroup
               name="date"
@@ -41,6 +42,7 @@ export function ConnectForm() {
                 placeholder: "If you know them",
                 optional: true,
               }}
+              styling={{ container: "sm:col-span-1 col-span-2" }}
             />
             <InputGroup
               name="email"
@@ -58,6 +60,7 @@ export function ConnectForm() {
                 error: methods.formState.errors.email?.message,
                 required: true,
               }}
+              styling={{ container: "sm:col-span-1 col-span-2" }}
             />
             <InputGroup
               name="number"
@@ -67,6 +70,7 @@ export function ConnectForm() {
                 type: "tel",
                 optional: true,
               }}
+              styling={{ container: "sm:col-span-1 col-span-2" }}
             />
             <InputAreaGroup
               name="comment"
@@ -93,13 +97,13 @@ export function ConnectForm() {
             <button type="submit" className={_styling.container}>
               Send Email
             </button>
-            <span className="flex flex-col sm:flex-row gap-1 items-baseline ml-auto col-start-2">
-              <div>Prefer email? Write us at</div>
+            <span className="flex flex-col *:mx-auto sm:*:mx-0 sm:flex-row sm:flex-wrap gap-1 items-baseline sm:justify-center w-full col-span-2">
+              <div className="text-white">Prefer email? Write us at</div>
               <Link
                 to="mailto:stay@dahliaandcedar.com?subject=The%20Garden%20Apartment%20Inquiry"
                 className="text-accent-1"
               >
-                stay@dahliaandcedar.con
+                stay@dahliaandcedar.com
               </Link>
             </span>
           </div>
