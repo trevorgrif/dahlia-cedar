@@ -68,8 +68,6 @@ export function InputGroup({
     error: cn({ hidden: !error }, "text-red-400"),
   };
 
-  console.log(error);
-
   return (
     <div className={_styling.container}>
       <label className={_styling.label} htmlFor={name}>
