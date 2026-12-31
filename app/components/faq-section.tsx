@@ -19,9 +19,10 @@ export function FAQSection() {
             <Summary>Is the apartment private?</Summary>
             <Content>
               <p>
-                Yes. The Garden Apartment is a private apartment with its own
-                entrance. The backyard, garden, hot tub, sauna, fire pit and
-                treehouse are shared with your hosts.
+                Yes. The Garden Apartment is tucked at the back of our home,
+                with its own private entrance. We share the backyard garden, hot
+                tub, sauna, fire pit and treehouse with our guests, but we'll
+                always give you your space while you're enjoying them.
               </p>
             </Content>
           </Details>
@@ -70,8 +71,8 @@ export function FAQSection() {
             </Summary>
             <Content>
               <p>
-                The apartment is a couple miles from downtown, about a 10-minute
-                drive.
+                The apartment is in a quiet neighborhood, a couple miles from
+                downtown Coeur d'Alene, about a 10-minute drive.
               </p>
             </Content>
           </Details>
