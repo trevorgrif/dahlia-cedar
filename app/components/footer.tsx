@@ -14,7 +14,7 @@ export function Footer() {
           to="mailto:stay@dahliaandcedar.com?subject=The%20Garden%20Apartment%20Inquiry"
           className="text-accent-1 text-sm"
         >
-          stay@dahliaandcedar.con
+          stay@dahliaandcedar.com
         </Link>
       </div>
       <ViewAvailabilityButton className="ml-auto" />
