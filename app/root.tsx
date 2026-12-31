@@ -24,6 +24,9 @@ export const links: Route.LinksFunction = () => [
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
+  const description =
+    "A peaceful garden vacation rental for two, tucked at the back of our home in Coeur d'Alene, Idaho, with a private entrance and a shared hot tub, sauna and garden.";
+
   return (
     <html lang="en" className="scrollbar-hidden">
       <head>
@@ -33,14 +36,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
           property="og:image"
           content="/photos/apartment/living_room_3.jpg"
         />
-        <meta
-          name="description"
-          content="A private, peaceful garden apartment near downtown Coeur d’Alene, Idaho, with hot tub and sauna access."
-        />
-        <meta
-          name="og:description"
-          content="A private, peaceful garden apartment near downtown Coeur d’Alene, Idaho, with hot tub and sauna access."
-        />
+        <meta name="description" content={description} />
+        <meta name="og:description" content={description} />
         <link rel="icon" href="/photos/logo/icon.png" />
         <Meta />
         <Links />

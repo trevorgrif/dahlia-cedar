@@ -29,7 +29,7 @@ export async function loader() {
 export default function () {
   return (
     <main className="flex flex-col">
-      <title>Dahlia & Cedar | Garden Apartment in Coeur d'Alene</title>
+      <title>Dahlia & Cedar | Coeur d'Alene Vacation Rental</title>
       <Toaster />
       <Header>
         <HeaderTag href="#apartment">The Apartment</HeaderTag>
