@@ -52,9 +52,10 @@ export function GardenSection() {
             room to slow down.
           </H2>
           <div className="text-white w-full max-w-xl text-pretty text-center leading-7 md:leading-8 md:text-lg">
-            Wander the garden paths, soak in the hot tub, warm up in the sauna,
-            linger by the fire, or climb up to the treehouse to sip your morning
-            coffee.
+            The backyard garden is shared with your hosts. Wander the paths, sit
+            by the pond, soak in the hot tub, warm up in the sauna, linger by
+            the fire pit, or climb up to the treehouse to sip your morning
+            coffee. Your hosts are usually nearby if you need anything.
           </div>
         </div>
       </div>
