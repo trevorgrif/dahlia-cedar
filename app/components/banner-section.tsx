@@ -42,7 +42,7 @@ export function BannerSection() {
           <H1>relax, and reset.</H1>
         </div>
         <div className="text-lg md:text-xl flex gap-1.5 flex-col sm:flex-row">
-          <div>A private garden escape for two in</div>
+          <div>A private garden escape for two, tucked behind our home in</div>
           <div>Coeur d'Alene, Idaho</div>
         </div>
         <Suspense fallback={null}>
