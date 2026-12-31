@@ -1,7 +1,10 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import toast, { Toaster } from "react-hot-toast";
 import { AboutUsSection } from "~/components/about-us-section";
-import { ApartmentSection } from "~/components/apartment-section";
+import {
+  ApartmentSection,
+  ApartmentSectionNew,
+} from "~/components/apartment-section";
 import { BannerSection } from "~/components/banner-section";
 import { ConnectSection } from "~/components/connect-section";
 import { Email } from "~/components/emails/inquiry-email";
@@ -28,7 +31,7 @@ export async function loader() {
 
 export default function () {
   return (
-    <main className="flex flex-col">
+    <main className="flex flex-col bg-white">
       <title>Dahlia & Cedar | Coeur d'Alene Vacation Rental</title>
       <Toaster />
       <Header>
@@ -40,7 +43,8 @@ export default function () {
         <HeaderTag href="#connect">Connect With Us</HeaderTag>
       </Header>
       <BannerSection />
-      <ApartmentSection />
+      <ApartmentSectionNew />
+      {/* <ApartmentSection /> */}
       <GardenSection />
       <ReviewsSection />
       <AboutUsSection />
