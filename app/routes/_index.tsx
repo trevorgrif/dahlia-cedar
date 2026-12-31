@@ -38,6 +38,16 @@ export default function () {
         <HeaderTag href="#connect">Connect With Us</HeaderTag>
       </Header>
       <BannerSection />
+      <ClientOnly>
+        <div
+          className="ownerrez-widget"
+          data-propertyid="4af35e594d4c4ae69e00991ea9535395"
+          data-widget-type="Reviews"
+          data-widgetid="8533bac914834f0b9ffbf9441dbeb07c"
+        ></div>
+        <script async src="https://app.ownerrez.com/widget.js"></script>
+      </ClientOnly>
+
       <ApartmentSection />
       <GardenSection />
       <ReviewsSection />
@@ -51,6 +61,7 @@ export default function () {
 
 import { renderToStaticMarkup } from "react-dom/server";
 import { Email } from "~/components/emails/inquiry-email";
+import { ClientOnly } from "~/components/client-only";
 
 export async function action({ request }: Route.ActionArgs) {
   const form = await request.json();
