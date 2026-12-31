@@ -67,7 +67,7 @@ export function ApartmentSectionNew() {
   return (
     <section
       id="apartment"
-      className="bg-white shrink scroll-mt-(--header) w-360 mx-auto"
+      className="bg-white shrink scroll-mt-(--header) mx-auto w-11/12 md:w-10/12 lg:w-9/12"
     >
       <div className="grid grid-cols-1 md:grid-cols-[1.2fr_1fr] md:max-h-min">
         <span className="flex flex-col gap-6 md:gap-8 justify-center px-6 py-10 md:px-16 md:py-8 h-fit">
@@ -87,9 +87,9 @@ export function ApartmentSectionNew() {
 
         {/* Mobile: photos on top with a fixed aspect ratio. Desktop: right column. */}
         <div className="relative aspect-4/3 md:aspect-auto">
-          <div className="absolute inset-0">
+          <div className="absolute inset-0 flex flex-col justify-center">
             <Carousel>
-              <Carousel.Slider>
+              <Carousel.Slider styling={{ container: "h-180 w-full" }}>
                 {photos.map((name) => (
                   <Carousel.Slide
                     key={name}
@@ -101,7 +101,7 @@ export function ApartmentSectionNew() {
                       src={`/photos/apartment/${name}.jpg`}
                       alt=""
                       loading="lazy"
-                      className="absolute inset-0 size-full object-cover"
+                      className="absolute inset-0 w-full h-full object-cover"
                     />
                   </Carousel.Slide>
                 ))}

@@ -20,7 +20,10 @@ const photos = [
 
 export function GardenSection() {
   return (
-    <section id="garden" className="scroll-mt-(--header) w-360 mx-auto py-12">
+    <section
+      id="garden"
+      className="scroll-mt-(--header) mx-auto w-11/12 md:w-10/12 lg:w-9/12 mt-20"
+    >
       <div className="grid grid-cols-1 md:grid-cols-[60%_40%] h-full">
         {/* Mobile: photos on top with a fixed aspect ratio. Desktop: left column. */}
         <div className="relative order-2 md:order-0 aspect-4/3 md:aspect-auto">

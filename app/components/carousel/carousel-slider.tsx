@@ -1,8 +1,15 @@
 import { cloneElement, use, useEffect, type PropsWithChildren } from "react";
 import { CarouselContext } from "./carousel-context";
+import { cn } from "cn";
 
-export function CarouselSlider({ children }: PropsWithChildren) {
+export function CarouselSlider({
+  children,
+  styling,
+}: PropsWithChildren<{ styling?: { container?: string } }>) {
   const { setActive } = use(CarouselContext);
+  const _styling = {
+    container: styling?.container,
+  };
 
   useEffect(() => {
     const id = setInterval(() => {
@@ -27,6 +34,10 @@ export function CarouselSlider({ children }: PropsWithChildren) {
       );
 
   return (
-    <div className="relative grid overflow-hidden h-full">{_children}</div>
+    <div
+      className={cn("relative grid overflow-hidden h-full", _styling.container)}
+    >
+      {_children}
+    </div>
   );
 }

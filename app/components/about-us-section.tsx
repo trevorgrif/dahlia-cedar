@@ -4,7 +4,10 @@ import { SectionSmallHeader } from "./section-small-header";
 
 export function AboutUsSection() {
   return (
-    <section id="about" className="bg-white shrink scroll-mt-(--header)">
+    <section
+      id="about"
+      className="bg-white shrink scroll-mt-(--header) mx-auto w-11/12 md:w-10/12 lg:w-9/12"
+    >
       <div className="grid grid-cols-1 md:grid-cols-[1.2fr_1fr] md:max-h-min md:min-h-180">
         <div className="flex flex-col gap-6 md:gap-8 px-6 py-10 md:px-32 md:py-16 justify-center">
           <SectionSmallHeader>About Us</SectionSmallHeader>
@@ -26,7 +29,11 @@ export function AboutUsSection() {
           <div className="absolute inset-0">
             <Carousel>
               <Carousel.Slider>
-                <Carousel.Slide>
+                <Carousel.Slide
+                  styling={{
+                    container: "rounded-2xl shadow-xl overflow-clip m-12",
+                  }}
+                >
                   <img
                     src="/photos/selfie.jpg"
                     alt="Your hosts"
