@@ -31,7 +31,8 @@ export function ApartmentSection() {
           </div>
           <div className="text-neutral-600 md:text-lg">
             Everything you need for a quiet getaway, so you can settle in and
-            let the outside world wait.
+            let the outside world wait.The apartment is tucked at the back of
+            our home in a quiet neighborhood, with its own private entrance.
           </div>
           <FeatureTable />
           <ViewAvailabilityButton className="w-full md:w-fit text-neutral" />
