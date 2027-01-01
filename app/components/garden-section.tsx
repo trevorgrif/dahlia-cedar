@@ -23,36 +23,36 @@ export function GardenSection() {
       <div className="grid grid-cols-1 lg:grid-cols-[60%_40%] h-full">
         {/* Mobile: photos on top with a fixed aspect ratio. Desktop: left column. */}
         <div className="relative order-2 lg:order-0 aspect-4/3 lg:aspect-auto">
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-4 rounded-4xl overflow-clip">
             <img
               src={`/photos/garden/flowers_1.jpg`}
               alt=""
               loading="lazy"
-              className="rounded-4xl overflow-clip shadow-xl h-80 w-full object-cover col-span-2"
+              className="shadow-xl h-80 w-full object-cover col-span-2"
             />
             <img
               src={`/photos/garden/spa.jpg`}
               alt=""
               loading="lazy"
-              className="rounded-4xl overflow-clip shadow-xl h-80 w-full object-cover"
+              className="shadow-xl h-80 w-full object-cover"
             />
             <img
               src={`/photos/garden/fire_1.jpg`}
               alt=""
               loading="lazy"
-              className="rounded-4xl overflow-clip shadow-xl h-80 w-full object-cover"
+              className="shadow-xl h-80 w-full object-cover"
             />
             <img
               src={`/photos/garden/fire_2.jpg`}
               alt=""
               loading="lazy"
-              className="rounded-4xl overflow-clip shadow-xl h-80 w-full object-cover"
+              className="shadow-xl h-80 w-full object-cover"
             />
             <img
               src={`/photos/garden/pond.jpg`}
               alt=""
               loading="lazy"
-              className="rounded-4xl overflow-clip shadow-xl h-80 w-full object-cover"
+              className="shadow-xl h-80 w-full object-cover"
             />
           </div>
         </div>
