@@ -5,19 +5,16 @@ import { SectionSmallHeader } from "./section-small-header";
 
 export function FAQSection() {
   return (
-    <section
-      id="faq"
-      className="shrink scroll-mt-(--header) mx-auto w-11/12 md:w-10/12 lg:w-9/12"
-    >
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-0 px-6 py-12 md:p-32">
-        <div className="flex flex-col justify-center gap-6 md:gap-8">
+    <section id="faq" className="shrink scroll-mt-(--header) page-stack">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-0 px-6 py-12 lg:p-32">
+        <div className="flex flex-col justify-center gap-6 lg:gap-8">
           <SectionSmallHeader>Good to know</SectionSmallHeader>
           <div className="flex flex-col gap-2">
             <H2>Frequently asked</H2>
             <H2>questions.</H2>
           </div>
         </div>
-        <div className="flex flex-col gap-8 border rounded-2xl border-primary-1/50 py-8 divide-y divide-primary-1/50">
+        <div className="flex flex-col border rounded-2xl border-primary-1/50 divide-y divide-primary-1/50">
           <Details>
             <Summary>Is the apartment private?</Summary>
             <Content>
@@ -87,7 +84,7 @@ export function FAQSection() {
 
 function Details({ children }: PropsWithChildren) {
   return (
-    <details className="px-6 group flex flex-col gap-4 hover:cursor-pointer [interpolate-size:allow-keywords] details-content:h-0 details-content:overflow-hidden details-content:opacity-0 details-content:transition-[height,opacity,content-visibility] details-content:duration-300 details-content:ease-in-out details-content:transition-discrete open:details-content:h-auto open:details-content:opacity-100 motion-reduce:details-content:transition-none">
+    <details className="px-6 pt-4 group flex flex-col gap-4 hover:cursor-pointer [interpolate-size:allow-keywords] details-content:h-0 details-content:overflow-hidden details-content:opacity-0 details-content:transition-[height,opacity,content-visibility] details-content:duration-300 details-content:ease-in-out details-content:transition-discrete open:details-content:h-auto open:details-content:opacity-100 motion-reduce:details-content:transition-none">
       {children}
     </details>
   );
@@ -106,5 +103,5 @@ function Summary({ children }: PropsWithChildren) {
 }
 
 function Content({ children }: PropsWithChildren) {
-  return <div className="text-neutral-600 py-4">{children}</div>;
+  return <div className="text-neutral-600 pb-4">{children}</div>;
 }

@@ -16,7 +16,7 @@ export function ReviewsSection() {
 
   return (
     <section id="reviews" className="bg-[#fff8e9] scroll-mt-(--header) py-10">
-      <div className="flex flex-col gap-6 md:max-h-min mx-auto w-11/12 md:w-10/12 lg:w-9/12">
+      <div className="flex flex-col gap-6 md:max-h-min page-stack">
         <span className="flex flex-col gap-6 md:gap-8 justify-center px-6 py-10 md:px-16 md:py-8 h-fit">
           <SectionSmallHeader>Guest Reviews</SectionSmallHeader>
           <div className="flex flex-col text-3xl md:text-4xl">

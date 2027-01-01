@@ -4,7 +4,7 @@ import { H1 } from "./header-1";
 import { ViewAvailabilityButton } from "./view-availability-button";
 import { ReviewOverview } from "./review-overview";
 
-const SLIDE_HEIGHT = "h-[calc(100dvh-var(--header)+4px)]";
+const SLIDE_HEIGHT = "h-[calc(100dvh)]";
 
 const slides = [
   { src: "/photos/landing/balcony.jpg", className: "object-[0%_25%]" },
@@ -48,7 +48,7 @@ export function BannerSection() {
         <Suspense fallback={null}>
           <ReviewOverview />
         </Suspense>
-        <ViewAvailabilityButton className="w-full md:w-fit bg-neutral" />
+        <ViewAvailabilityButton className="w-full md:w-fit" />
       </div>
     </section>
   );

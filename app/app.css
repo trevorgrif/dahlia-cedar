@@ -41,3 +41,7 @@ details > summary {
     display: none; /* Chrome, Safari, Opera */
   }
 }
+
+@utility page-stack {
+  @apply mx-auto w-11/12 lg:w-10/12 2xl:w-9/12;
+}

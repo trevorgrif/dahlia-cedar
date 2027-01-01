@@ -12,12 +12,13 @@ export function ViewAvailabilityButton({
 }>) {
   const _styling = {
     container: cn(
+      "transition-colors hover:cursor-pointer text-sm px-2 py-1",
       {
-        "px-2 py-1 bg-accent-2 hover:bg-accent-1 text-primary-2 rounded-sm":
+        "lg:px-4 lg:py-2 bg-black font-medium hover:bg-accent-1 text-white rounded-xl":
           variant === "solid",
       },
       {
-        "px-2 py-1 border-b-2 border-transparent hover:border-accent-2 text-primary-2 transition-color":
+        "lg:px-2 lg:py-1 border-b-2 border-transparent hover:border-accent-2 text-primary-2 transition-color":
           variant === "ghost",
       },
 
@@ -30,9 +31,10 @@ export function ViewAvailabilityButton({
       to={route_map._external.airbnb}
       target="_blank"
       rel="noopener noreferrer"
-      className={_styling.container}
     >
-      View Availability
+      <button type="button" className={_styling.container}>
+        Check availability
+      </button>
     </Link>
   );
 }
