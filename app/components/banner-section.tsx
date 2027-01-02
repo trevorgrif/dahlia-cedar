@@ -7,7 +7,7 @@ import { ReviewOverview } from "./review-overview";
 const SLIDE_HEIGHT = "h-[calc(100dvh)]";
 
 const slides = [
-  { src: "/photos/landing/balcony.jpg", className: "object-[0%_25%]" },
+  { src: "/photos/landing/balcony.webp", className: "object-[0%_25%]" },
   // { src: "/photos/landing/entrance.jpg" },
   // { src: "/photos/landing/garden_1.png" },
   // { src: "/photos/landing/garden_2.jpg" },
