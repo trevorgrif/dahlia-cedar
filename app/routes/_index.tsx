@@ -15,6 +15,7 @@ import { computeReviewMetrics } from "~/server/compute-review-metrics";
 import { filtered_reviews } from "~/server/filtered-reviews";
 import { transporter } from "~/server/mail-service/mail-transporter";
 import type { Route } from "./+types/_index";
+import { BookingSection } from "~/components/booking-section";
 
 export type MainLoader = typeof loader;
 
@@ -28,7 +29,7 @@ export async function loader() {
 
 export default function () {
   return (
-    <main className="bg-white">
+    <main className="bg-background">
       <title>Dahlia & Cedar | Coeur d'Alene Vacation Rental</title>
       <Toaster />
       <Header>
@@ -39,10 +40,11 @@ export default function () {
         <HeaderTag href="#faq">FAQ</HeaderTag>
         <HeaderTag href="#connect">Connect With Us</HeaderTag>
       </Header>
-      <div className="flex flex-col bg-white md:gap-4 xl:gap-16 2xl:gap-24">
+      <div className="flex flex-col md:gap-4 xl:gap-16 2xl:gap-24">
         <BannerSection />
         <ApartmentSection />
         <GardenSection />
+        <BookingSection />
         <ReviewsSection />
         <AboutUsSection />
         <FAQSection />

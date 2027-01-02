@@ -75,7 +75,7 @@ function FeatureHeader({ children }: PropsWithChildren) {
 
 function FeatureCard({ children }: PropsWithChildren) {
   return (
-    <div className="border-primary-1/25 border flex flex-col gap-3 p-4 relative rounded-lg overflow-clip">
+    <div className="bg-white/50 shadow-lg border-primary-1/25 border flex flex-col gap-3 p-4 relative rounded-lg overflow-clip">
       <div className="absolute top-0 left-0 w-16 h-0.5 bg-accent-2" />
       {children}
     </div>

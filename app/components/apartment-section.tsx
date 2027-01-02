@@ -21,10 +21,7 @@ const photos = [
 
 export function ApartmentSection() {
   return (
-    <section
-      id="apartment"
-      className="bg-white shrink scroll-mt-(--header) page-stack"
-    >
+    <section id="apartment" className="shrink scroll-mt-(--header) page-stack">
       <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] lg:max-h-min">
         <span className="flex flex-col gap-6 md:gap-8 justify-center px-6 py-10 md:px-16 md:py-8 h-fit">
           <SectionSmallHeader>The Apartment</SectionSmallHeader>

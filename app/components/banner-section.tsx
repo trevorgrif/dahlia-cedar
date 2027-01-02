@@ -8,11 +8,11 @@ const SLIDE_HEIGHT = "h-[calc(100dvh)]";
 
 const slides = [
   { src: "/photos/landing/balcony.jpg", className: "object-[0%_25%]" },
-  { src: "/photos/landing/entrance.jpg" },
-  { src: "/photos/landing/garden_1.png" },
-  { src: "/photos/landing/garden_2.jpg" },
-  { src: "/photos/landing/hottub.jpg" },
-  { src: "/photos/landing/windows.jpg" },
+  // { src: "/photos/landing/entrance.jpg" },
+  // { src: "/photos/landing/garden_1.png" },
+  // { src: "/photos/landing/garden_2.jpg" },
+  // { src: "/photos/landing/hottub.jpg" },
+  // // { src: "/photos/landing/windows.jpg" },
 ];
 
 export function BannerSection() {
@@ -23,7 +23,7 @@ export function BannerSection() {
     >
       <Carousel>
         <Carousel.Slider>
-          {slides.map(({ src, className = "" }) => (
+          {slides.map(({ src, className }) => (
             <Carousel.Slide key={src} styling={{ container: SLIDE_HEIGHT }}>
               <img
                 src={src}

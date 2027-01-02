@@ -4,10 +4,7 @@ import { SectionSmallHeader } from "./section-small-header";
 
 export function AboutUsSection() {
   return (
-    <section
-      id="about"
-      className="bg-white shrink scroll-mt-(--header) page-stack"
-    >
+    <section id="about" className="shrink scroll-mt-(--header) page-stack">
       <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] lg:max-h-min lg:min-h-180">
         <div className="flex flex-col gap-6 lg:gap-8 px-6 py-10 lg:px-32 lg:py-16 justify-center">
           <SectionSmallHeader>About Us</SectionSmallHeader>

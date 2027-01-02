@@ -45,3 +45,7 @@ details > summary {
 @utility page-stack {
   @apply mx-auto w-11/12 lg:w-10/12 2xl:w-9/12;
 }
+
+@theme {
+  --color-background: oklch(100% 0.02129 40);
+}

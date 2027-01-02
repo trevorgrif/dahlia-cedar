@@ -14,7 +14,7 @@ export function FAQSection() {
             <H2>questions.</H2>
           </div>
         </div>
-        <div className="flex flex-col border rounded-2xl border-primary-1/50 divide-y divide-primary-1/50">
+        <div className="flex flex-col border rounded-2xl border-primary-1/10 divide-y divide-primary-1/10 bg-white/50 shadow-md">
           <Details>
             <Summary>Is the apartment private?</Summary>
             <Content>
